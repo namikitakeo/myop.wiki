@@ -1,7 +1,6 @@
 Welcome to the myop wiki!
 
 ## TODO
-* client should be registered with redirect_uri
 * access, error, debug log and error response
 * token, tokeninfo and userinfo endpoint
 * scope profile, phone and address

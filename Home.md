@@ -11,7 +11,5 @@ Welcome to the myop wiki!
 
 ## OUT OF SCOPE
 * client credential flow
-* authorization code flow
-* response_type code
-* refresh token
-* hyblid flow
+* authorization code and hybrid flow
+* response_type code and refresh token

@@ -1,7 +1,7 @@
 Welcome to the myop wiki!
 
 ## TODO
-* single signon and logout
+* single sign on and logout
 * prompt login, login_hint
 * token, tokeninfo and userinfo endpoint
 * scope profile, phone and address

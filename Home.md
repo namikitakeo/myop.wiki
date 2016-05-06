@@ -1,10 +1,10 @@
 Welcome to the myop wiki!
 
 ## TODO
-* access, error, debug log and error response
+* single signon and logout
+* prompt login, login_hint
 * token, tokeninfo and userinfo endpoint
 * scope profile, phone and address
-* prompt login, login_hint
 * resource owner password credential flow
 * dynamic client registration endpoint
 

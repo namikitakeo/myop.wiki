@@ -2,7 +2,7 @@ Welcome to the myop wiki!
 
 ## TODO
 * tokeninfo and userinfo endpoint
-* scope profile, phone and address
+* profile, phone and address
 
 ## OUT OF SCOPE
 * authorization code and hybrid flow

@@ -1,7 +1,6 @@
 Welcome to the myop wiki!
 
 ## TODO
-* tokeninfo and userinfo endpoint
 * dynamic client registration endpoint
 
 ## OUT OF SCOPE
